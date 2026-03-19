@@ -1,0 +1,774 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About Gravity Classes Aligarh</title>
+
+  <!-- Bootstrap -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.1.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- FontAwesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+    integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+  <!-- Gravity Theme CSS -->
+  <link rel="stylesheet" href="style.css">
+
+  <style>
+    /* ================= CUSTOM ABOUT STYLES ================= */
+    body {
+      font-family: 'Poppins', sans-serif;
+      overflow-x: hidden;
+    }
+
+    h2.section-title {
+      font-weight: 700;
+      font-size: 32px;
+      color: black;
+      position: relative;
+      display: inline-block;
+    }
+
+    h2.section-title::after {
+      content: "";
+      width: 60px;
+      height: 4px;
+      background: #39a164;
+      position: absolute;
+      left: 0;
+      bottom: -8px;
+      border-radius: 3px;
+    }
+
+    p {
+      color: #333;
+      line-height: 1.8;
+    }
+
+    
+
+    /* ================= WHO WE ARE ================= */
+    .about-section {
+      padding: 78px 0;
+    }
+
+    .about-image {
+      width: 100%;
+      border-radius: 14px;
+      box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+    }
+
+    .about-points li {
+      list-style: none;
+      margin-bottom: 12px;
+      font-size: 16px;
+      font-weight: 500;
+      color: #39a164;
+      display: flex;
+      align-items: center;
+    }
+
+    .about-points li i {
+      font-size: 20px;
+      margin-right: 10px;
+      color: #39a164;
+    }
+
+    /* ================= VISION & MISSION ================= */
+    .vm-section {
+      padding: 80px 0;
+      background: #f3f6ff;
+    }
+
+    .vm-card {
+      background: #ffffff;
+      padding: 30px;
+      border-radius: 14px;
+      border: 1px solid #dfe6ff;
+      transition: 0.3s;
+      text-align: center;
+    }
+
+    .vm-card:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 12px 25px rgba(0, 0, 80, 0.1);
+    }
+
+    .vm-card i {
+      font-size: 45px;
+      margin-bottom: 12px;
+      color: #39a164;
+    }
+
+    .vm-card h3 {
+      font-weight: 700;
+      color: #39a164;
+    }
+
+    /* ================= WHY CHOOSE US ================= */
+    .why-section {
+      padding: 80px 0;
+    }
+
+    .feature-card {
+      background: #ffffff;
+      border-radius: 14px;
+      padding: 30px;
+      border: 1px solid #e3e7ff;
+      transition: 0.3s ease;
+      height: 100%;
+      text-align: center;
+    }
+
+    .feature-card:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 12px 25px rgba(0, 0, 80, 0.12);
+    }
+
+    .feature-card i {
+      font-size: 45px;
+      margin-bottom: 10px;
+      color: #39a164;
+    }
+
+    .feature-card h4 {
+      font-weight: 700;
+      color: #39a164;
+      margin-bottom: 10px;
+    }
+
+    /* ================= FACULTY SECTION ================= */
+    /* FACULTY SECTION */
+.faculty-section {
+  padding: 80px 0;
+  background: linear-gradient(135deg, #e8f5e8 0%, #c8e6c9 50%, #f0f4f0 100%);
+}
+
+/* INTRO */
+.faculty-intro {
+  text-align: center;
+  margin-bottom: 60px;
+}
+
+.faculty-intro h2 {
+  font-weight: 700;
+  font-size: 42px;
+  color: black;
+  margin-bottom: 15px;
+}
+
+.faculty-intro p {
+  font-size: 18px;
+  color: #555;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+/* SUBJECT TITLES */
+.subject-title {
+  font-weight: 700;
+  font-size: 28px;
+  color: #39a164;
+  position: relative;
+  padding-bottom: 15px;
+}
+
+.subject-title::after {
+  content: "";
+  width: 50px;
+  height: 3px;
+  background: #39a164;
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  border-radius: 3px;
+}
+
+/* FACULTY GROUP */
+.faculty-subject-group {
+  margin-bottom: 50px;
+}
+
+/* ================================
+   FIXED SHAPE CARD (THE IMPORTANT PART)
+   ================================ */
+.faculty-card {
+  background: #ffffff;
+  border-radius: 14px;
+  overflow: hidden;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  transition: 0.3s ease;
+  
+  /* To make all cards equal */
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+
+  /* NEW → Keeps all cards same height */
+  min-height: 430px;  
+  max-height: 430px;
+}
+
+.faculty-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 12px 30px rgba(57, 161, 100, 0.2);
+}
+
+/* FIXED IMAGE WRAPPER */
+.faculty-img-wrapper {
+  width: 100%;
+  height: 180px; /* ← Reduced & fixed height */
+  overflow: hidden;
+  background: linear-gradient(135deg, #39a164, #0A1A66);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.faculty-img-wrapper i {
+  font-size: 70px;
+  color: #ffffff;
+}
+
+/* TEXT AREA FIXED HEIGHT */
+.faculty-info {
+  padding: 20px;
+  text-align: left;
+
+  /* NEW → Scroll internally if text is too long */
+  overflow-y: auto;
+  scrollbar-width: none; /* Firefox */
+}
+
+/* Hide scrollbar for Chrome, Safari and Edge */
+.faculty-info::-webkit-scrollbar {
+  display: none;
+}
+
+/* HEADINGS */
+.faculty-info h4 {
+  font-weight: 700;
+  font-size: 20px;
+  color: black;
+  margin-bottom: 5px;
+  text-align: center;
+}
+
+.faculty-info .subject {
+  font-size: 14px;
+  color: #39a164;
+  font-weight: 600;
+  margin-bottom: 10px;
+  text-align: center;
+  display: block;
+}
+
+/* TEXT */
+.faculty-info p {
+  font-size: 13px;
+  color: #555;
+  line-height: 1.6;
+  margin-bottom: 8px;
+}
+
+    /* ================= STATS ================= */
+    .stats-section {
+      background: #f4f4f4;
+      padding: 70px 0;
+      color: #fff;
+    }
+
+    .stat-number {
+      font-size: 38px;
+      font-weight: 700;
+    }
+
+    .stat-icon {
+      font-size: 45px;
+      margin-bottom: 12px;
+    }
+
+    /* ================= CTA ================= */
+    .cta-section {
+      padding: 70px 0;
+      background: #f9fbff;
+      text-align: center;
+    }
+
+    .cta-section h2 {
+      font-weight: 700;
+      color: black;
+    }
+
+    .cta-section .btn {
+      background: #39a164;
+      color: #fff;
+      padding: 12px 32px;
+      font-size: 18px;
+      border-radius: 10px;
+      margin-top: 10px;
+      transition: 0.3s ease;
+    }
+
+    .cta-section .btn:hover {
+      background: black;
+    }
+    .container .fas{
+        color: #39a164;
+    }
+    .container .stat-number{
+        color: #39a164;
+    }
+    
+    /* ================= Responsive ================= */
+    @media (max-width: 768px) {
+      .about-hero h1 {
+        font-size: 34px;
+      }
+      .about-hero p {
+        font-size: 16px;
+      }
+      .faculty-intro h2 {
+        font-size: 28px;
+      }
+      .faculty-card {
+        margin-bottom: 20px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- ================= TOP HEADER ================= -->
+  <div class="top-header bg-yac">
+    <marquee behavior="scroll" direction="left" scrollamount="6">
+
+      <span class="mx-5">🎉 Gravity Classes Results 2023: 150+ Selections in IIT-JEE Advanced!</span>
+
+      <span class="mx-5">🔥 Admissions Open for Academic Session 2026-27 - Visit our Aligarh Center</span>
+
+      <span class="mx-5">🏆 NEET 2023 Topper: Rahul Sharma - AIR 45 - A Proud Gravity Student</span>
+
+      <span class="mx-5">📢 Scholarship Test (GST) scheduled for next Sunday! Register Now</span>
+
+      <span class="mx-5">🌟 New Foundation Batches for 8th, 9th &amp; 10th Starting Soon!</span>
+
+    </marquee>
+  </div>
+
+  <!-- ================= WHATSAPP WIDGET ================= -->
+  <section class="wapp-section">
+    <a href="https://wa.me/918573986324" target="_blank" aria-label="Chat on WhatsApp">
+      <img src="assets/images/logo/whatsappLogo.png" alt="WhatsApp Chat for Gravity Classes.in" class="w-img">
+    </a>
+  </section>
+
+  <!-- ================= NAVBAR ================= -->
+  <header class="header" data-header>
+    <div class="container d-flex justify-content-between align-items-center">
+      <a href="/" class="logo d-flex align-items-center" aria-label="Go to homepage">
+        <img src="assets/images/logo/Gravity-logo.png" width="155" alt="gravity Logo" class="img-fluid" />
+      </a>
+
+      <!-- Mobile Backdrop -->
+      <div class="navbar-backdrop" data-navbar-backdrop></div>
+
+      <nav class="navbar navbar-expand-lg sidebar-nav" data-navbar>
+        <div class="container-fluid">
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarContent"
+            aria-controls="navbarContent" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <div class="collapse navbar-collapse" id="navbarContent">
+            <button class="navbar-close btn btn-outline-secondary d-lg-none" type="button" data-bs-toggle="collapse"
+              data-bs-target="#navbarContent" aria-label="Close navigation">
+              <span>×</span>
+            </button>
+            <!-- Mobile Logo Header -->
+            <div class="navbar-brand-mobile d-lg-none">
+              <img src="assets/images/logo/Gravity-logo.png" alt="Gravity Logo" />
+            </div>
+            <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+              <li class="nav-item mx-2">
+                <a href="index.html" class="nav-link text-yac" data-nav-link><strong>Home</strong></a>
+              </li>
+              <li class="nav-item mx-2">
+                <a href="about.html" class="nav-link text-yac" data-nav-link><strong>About</strong></a>
+              </li>
+              <li class="nav-item dropdown-hover">
+                <a class="nav-link dropdown-toggle mx-2 text-yac" href="#" id="productsDropdown" role="button"
+                  data-bs-toggle="dropdown" aria-expanded="false">
+                  <strong>Preparation</strong>
+                </a>
+                <ul class="dropdown-menu-custom" aria-labelledby="productsDropdown">
+                  <li><a class="dropdown-item text-yac" href="iit-jee-preparation.html">IIT-JEE</a></li>
+                  <li><a class="dropdown-item text-yac" href="neet-preparation.html">NEET</a></li>
+                  <li><a class="dropdown-item text-yac" href="foundation-preparation.html">Foundation</a></li>
+                  <li><a class="dropdown-item text-yac" href="entrance-preparation.html">XI Entrance</a></li>
+                </ul>
+              </li>
+              <li class="nav-item mx-2">
+                <a href="result.html" class="nav-link text-yac" data-nav-link><strong>Results</strong></a>
+              </li>
+              <li class="nav-item">
+                <a href="contact.html" class="nav-link mx-2 text-yac" data-nav-link><strong>Contact</strong></a>
+              </li>
+              <li class="nav-item">
+                <a href="blog.html" class="nav-link mx-2 text-yac" data-nav-link><strong>Blog</strong></a>
+              </li>
+            </ul>
+            <!-- Mobile Enroll Button -->
+            <a href="contact.html" class="mobile-enroll-btn d-lg-none">Enroll Now</a>
+          </div>
+        </div>
+      </nav>
+      <a href="contact.html" class="btn bg-success ms-3 d-none d-lg-inline-block">Enroll Now</a>
+    </div>
+  </header>
+
+  <!-- ================= WHO WE ARE ================= -->
+  <section class="about-section">
+    <div class="container">
+      <div class="row align-items-center">
+
+        <div class="col-lg-6 mb-4">
+          <img src="assets/images/preparation-banner/iit-post.jpg"
+               class="about-image"
+               alt="Gravity Classes Aligarh">
+        </div>
+
+        <div class="col-lg-6">
+          <h2 class="section-title">Who We Are</h2>
+          <p>
+            <strong>Gravity Classes Aligarh</strong> is a premier coaching institute delivering
+            exceptional results in IIT-JEE, NEET-UG, Foundation, Olympiads & NTSE.
+            We focus on conceptual clarity, disciplined learning, and personalized mentorship.
+          </p>
+
+          <p>
+            With over <strong>8 years of academic excellence</strong>, we guide students with advanced teaching methods,
+            structured study material & test-based evaluation systems.
+          </p>
+
+          <ul class="about-points mt-3">
+            <li><i class="fa fa-check-circle"></i> 5000+ IIT-JEE Qualified Students</li>
+            <li><i class="fa fa-check-circle"></i> 4500+ NEET Aspirants Selected</li>
+            <li><i class="fa fa-check-circle"></i> Expert Faculty from IIT & Top Colleges</li>
+            <li><i class="fa fa-check-circle"></i> Best Study Material & Mock Tests</li>
+          </ul>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= VISION & MISSION ================= -->
+  <section class="vm-section">
+    <div class="container">
+      <div class="row g-4">
+
+        <div class="col-md-6">
+          <div class="vm-card">
+            <i class="fas fa-eye"></i>
+            <h3>Our Vision</h3>
+            <p>To become India’s most trusted coaching institution by empowering students to achieve their dreams in IIT-JEE & NEET.</p>
+          </div>
+        </div>
+
+        <div class="col-md-6">
+          <div class="vm-card">
+            <i class="fas fa-bullseye"></i>
+            <h3>Our Mission</h3>
+            <p>To provide high-quality coaching, disciplined guidance & a learner-friendly environment that ensures academic excellence.</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= WHY CHOOSE US ================= -->
+  <section class="why-section">
+    <div class="container">
+
+      <h2 class="section-title text-center mb-5">Why Choose Gravity Classes?</h2>
+
+      <div class="row g-4">
+
+        <div class="col-md-4">
+          <div class="feature-card">
+            <i class="fas fa-chalkboard-teacher"></i>
+            <h4>Expert Faculty</h4>
+            <p>Highly experienced educators & IIT alumni shaping future achievers.</p>
+          </div>
+        </div>
+
+        <div class="col-md-4">
+          <div class="feature-card">
+            <i class="fas fa-book-open"></i>
+            <h4>Updated Study Material</h4>
+            <p>Scientifically designed modules, sheets & PYQs for deep practice.</p>
+          </div>
+        </div>
+
+        <div class="col-md-4">
+          <div class="feature-card">
+            <i class="fas fa-trophy"></i>
+            <h4>Proven Results</h4>
+            <p>Consistent AIRs in IIT-JEE & NEET — transforming dreams into reality.</p>
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ================= STATS ================= -->
+  <section class="stats-section">
+    <div class="container">
+      <div class="row text-center">
+
+        <div class="col-md-3 col-6 mb-4">
+          <i class="fas fa-graduation-cap stat-icon"></i>
+          <div class="stat-number">5000+</div>
+          <p class="stat-label text-bold">IIT-JEE Selections</p>
+        </div>
+
+        <div class="col-md-3 col-6 mb-4">
+          <i class="fas fa-user-md stat-icon"></i>
+          <div class="stat-number">4500+</div>
+          <p class="stat-label text-bold">NEET Selections</p>
+        </div>
+
+        <div class="col-md-3 col-6 mb-4">
+          <i class="fas fa-calendar-alt stat-icon"></i>
+          <div class="stat-number">8+</div>
+          <p class="stat-label text-bold">Years of Excellence</p>
+        </div>
+
+        <div class="col-md-3 col-6 mb-4">
+          <i class="fas fa-users stat-icon"></i>
+          <div class="stat-number">10000+</div>
+          <p class="stat-label text-bold">Students Trained</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= FACULTY INTRODUCTION SECTION ================= -->
+  <section class="faculty-section">
+    <div class="container">
+      <div class="faculty-intro">
+        <h2>Our Star Faculties</h2>
+        <p>UP's No.1 Brand is now in your city! With proven result, expert faculty and a strong legacy of excellence, Gravity Classes is here to shape your Future</p>
+      </div>
+
+      <!-- Physics Faculty -->
+      <div class="faculty-subject-group mb-5">
+        <h3 class="subject-title mb-4">Physics</h3>
+        <div class="row g-4">
+          <div class="col-lg-4 col-md-6 mb-4">
+            <div class="faculty-card">
+              <div class="faculty-img-wrapper">
+                <i class="fas fa-chalkboard-user"></i>
+              </div>
+              <div class="faculty-info">
+                <h4>AKBAR KAMAL</h4>
+                <div class="subject">Physics Expert</div>
+                <p><strong>Experience:</strong> 20+ Years</p>
+                <p><strong>Qualification:</strong> B.Tech, AMU</p>
+                <p><strong>Background:</strong> Ex. Faculty Narayana, Sri Chaitanya, Aakash Institute</p>
+                <p><strong>Achievements:</strong> Mentor of AIR 113, 335, 374 in JEE Advanced | AIR 30 in AIIMS</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-lg-4 col-md-6 mb-4">
+            <div class="faculty-card">
+              <div class="faculty-img-wrapper">
+                <i class="fas fa-chalkboard-user"></i>
+              </div>
+              <div class="faculty-info">
+                <h4>Nikhil Yadav</h4>
+                <div class="subject">Physics Expert</div>
+                <p><strong>Experience:</strong> 7+ Years</p>
+                <p><strong>Qualification:</strong> M.Tech NIT Kurukshetra, GATE Qualified</p>
+                <p><strong>Background:</strong> Ex. Faculty Aakash Institute, Narayana</p>
+                <p><strong>Achievements:</strong> Mentor of AIR 356, 678, 956 in JEE Advanced | AIR 435, 548 in NEET</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Chemistry Faculty -->
+      <div class="faculty-subject-group mb-5">
+        <h3 class="subject-title mb-4">Chemistry</h3>
+        <div class="row g-4">
+          <div class="col-lg-4 col-md-6 mb-4">
+            <div class="faculty-card">
+              <div class="faculty-img-wrapper">
+                <i class="fas fa-flask-vial"></i>
+              </div>
+              <div class="faculty-info">
+                <h4>AGRIM SINGHAL</h4>
+                <div class="subject">Chemistry Expert</div>
+                <p><strong>Experience:</strong> 7+ Years</p>
+                <p><strong>Qualification:</strong> M.Sc. Chemistry (IIT Guwahati), GATE Qualified</p>
+                <p><strong>Background:</strong> Ex. Faculty Aakash</p>
+                <p><strong>Achievements:</strong> Mentor of AIR 60, 75, 155, 168, 270 | International Rank 123 & 366 in Science Olympiad</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Biology Faculty -->
+      <div class="faculty-subject-group mb-5">
+        <h3 class="subject-title mb-4">Biology</h3>
+        <div class="row g-4">
+          <div class="col-lg-4 col-md-6 mb-4">
+            <div class="faculty-card">
+              <div class="faculty-img-wrapper">
+                <i class="fas fa-leaf"></i>
+              </div>
+              <div class="faculty-info">
+                <h4>Apurv Kumar</h4>
+                <div class="subject">Botany Expert</div>
+                <p><strong>Experience:</strong> 5+ Years</p>
+                <p><strong>Qualification:</strong> M.Sc. IIT-BHU, CSIR NET Qualified</p>
+                <p><strong>Achievements:</strong> Mentor of AIR 894 NEET</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-lg-4 col-md-6 mb-4">
+            <div class="faculty-card">
+              <div class="faculty-img-wrapper">
+                <i class="fas fa-microscope"></i>
+              </div>
+              <div class="faculty-info">
+                <h4>Vikas Yadav</h4>
+                <div class="subject">Zoology Expert</div>
+                <p><strong>Experience:</strong> 5+ Years</p>
+                <p><strong>Qualification:</strong> M.Sc. Zoology (Delhi University)</p>
+                <p><strong>Background:</strong> Ex. Faculty Aakash</p>
+                <p><strong>Achievements:</strong> Mentor of AIR 155, 172, 183, 247</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-lg-4 col-md-6 mb-4">
+            <div class="faculty-card">
+              <div class="faculty-img-wrapper">
+                <i class="fas fa-leaf"></i>
+              </div>
+              <div class="faculty-info">
+                <h4>Danish Ahmad</h4>
+                <div class="subject">Botany Expert</div>
+                <p><strong>Experience:</strong> 8 Years</p>
+                <p><strong>Qualification:</strong> M.Sc. Botany</p>
+                <p><strong>Background:</strong> Ex. Faculty Aakash & Allen</p>
+                <p><strong>Achievements:</strong> Mentor of AIR 155, 172, 183, 247</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ================= CTA ================= -->
+  <section class="cta-section">
+    <div class="container">
+      <h2>Ready To Begin Your Journey?</h2>
+      <p>Join the leading coaching institute in Aligarh & achieve your dream rank.</p>
+      <a href="contact.html" class="btn">Enroll Now</a>
+    </div>
+  </section>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="footer">
+    <div class="footer-content">
+      <div class="footer-logo">
+        <img src="assets/images/logo/logo-gravity.avif" alt="Gravity Logo">
+      </div>
+      <div class="footer-main ms-0 ms-lg-2">
+        <div class="footer-column mx-4 mx-lg-0">
+          <h3 class="about-heading">𝔸𝕓𝕠𝕦𝕥 𝔾𝕣𝕒𝕧𝕚𝕥𝕪 ℂ𝕝𝕒𝕤𝕤𝕖𝕤</h3>
+          <p><strong>𝘎𝘳𝘢𝘷𝘪𝘵𝘺 𝘊𝘭𝘢𝘴𝘴𝘦𝘴</strong> 𝘪𝘴 𝘢 𝘱𝘳𝘦𝘴𝘵𝘪𝘨𝘪𝘰𝘶𝘴 𝘪𝘯𝘴𝘵𝘪𝘵𝘶𝘵𝘦 𝘧𝘰𝘳
+            𝘵𝘩𝘦 𝘱𝘳𝘦𝘱𝘢𝘳𝘢𝘵𝘪𝘰𝘯 𝘰𝘧 𝘑𝘌𝘌 (𝘔𝘢𝘪𝘯), 𝘑𝘌𝘌 (𝘔𝘢𝘪𝘯 & 𝘈𝘥𝘷𝘢𝘯𝘤𝘦𝘥), 𝘔𝘦𝘥𝘪𝘤𝘢𝘭
+            (𝘕𝘌𝘌𝘛-𝘜𝘎), 𝘗𝘳𝘦-𝘕𝘶𝘳𝘵𝘶𝘳𝘦, 𝘢𝘯𝘥 𝘍𝘰𝘶𝘯𝘥𝘢𝘵𝘪𝘰𝘯 (𝘧𝘰𝘳 𝘊𝘭𝘢𝘴𝘴 𝘝𝘐𝘐𝘐 𝘵𝘰 𝘟,
+            𝘕𝘛𝘚𝘌, 𝘢𝘯𝘥 𝘖𝘭𝘺𝘮𝘱𝘪𝘢𝘥𝘴), 𝘸𝘪𝘵𝘩 𝘰𝘷𝘦𝘳 8 𝘺𝘦𝘢𝘳𝘴 𝘰𝘧 𝘦𝘹𝘱𝘦𝘳𝘪𝘦𝘯𝘤𝘦. 𝘛𝘰
+            𝘥𝘢𝘵𝘦, 𝘸𝘦 𝘩𝘢𝘷𝘦 𝘢𝘤𝘩𝘪𝘦𝘷𝘦𝘥 𝘰𝘷𝘦𝘳 5,000+ 𝘴𝘦𝘭𝘦𝘤𝘵𝘪𝘰𝘯𝘴 𝘪𝘯 𝘐𝘐𝘛-𝘑𝘌𝘌 𝘢𝘯𝘥
+            𝘰𝘷𝘦𝘳 4,500 𝘪𝘯 𝘮𝘦𝘥𝘪𝘤𝘢𝘭 𝘦𝘯𝘵𝘳𝘢𝘯𝘤𝘦 𝘦𝘹𝘢𝘮𝘪𝘯𝘢𝘵𝘪𝘰𝘯𝘴.</p>
+        </div>
+        <div class="footer-column ms-0 ps-0 ms-lg-5">
+          <h3>ℙ𝕣𝕖𝕡𝕒𝕣𝕒𝕥𝕚𝕠𝕟𝕤</h3>
+          <ul class="d-flex flex-column justify-content-start">
+            <li><a href="iit-jee-preparation.html">𝘐𝘐𝘛-𝘑𝘌𝘌</a></li>
+            <li><a href="neet-preparation.html">𝘕𝘌𝘌𝘛</a></li>
+            <li><a href="foundation-preparation.html">𝘍𝘰𝘶𝘯𝘥𝘢𝘵𝘪𝘰𝘯</a></li>
+            <li><a href="entrance-preparation.html">𝘟𝘐 𝘌𝘯𝘵𝘳𝘢𝘯𝘤𝘦</a></li>
+          </ul>
+        </div>
+        <div class="footer-column ms-0 ms-lg-4">
+          <h3>𝕆𝕥𝕙𝕖𝕣 𝕃𝕚𝕟𝕜𝕤</h3>
+          <ul>
+            <li><a href="blog.html">Blogs</a></li>
+            <li><a href="about.html">𝘈𝘣𝘰𝘶𝘵</a></li>
+            <li><a href="contact.html#map-section">𝘚𝘪𝘵𝘦𝘮𝘢𝘱</a></li>
+            <li><a href="contact.html">𝘊𝘰𝘯𝘵𝘢𝘤𝘵</a></li>
+          </ul>
+        </div>
+        <div class="footer-column ms-0 ms-lg-3">
+          <h3>ℂ𝕠𝕟𝕥𝕒𝕔𝕥</h3>
+          <ul>
+            <li><a
+                href="mailto:unigmaschoolofmathematics@gmail.com">unigmaschoolofmathematics@gmail.com</a>
+            </li>
+            <li><a href="tel:+918573986324"><i class="fas fa-phone pe-2"></i>+91 8573986324</a></li>
+            <li><a href="https://wa.me/+918573986324">𝘓𝘪𝘷𝘦 𝘊𝘩𝘢𝘵</a></li>
+          </ul>
+        </div>
+        <div class="footer-column">
+          <h3>𝕊𝕠𝕔𝕚𝕒𝕝 𝕃𝕚𝕟𝕜𝕤</h3>
+          <ul>
+            <div class="footer-social">
+              <li><a href="https://www.facebook.com/people/Gravity-Classes-Aligarh/61582843487046/?rdid=m7b41P0FhF3H3a2u&share_url=https%3A%2F%2Fwww.facebook.com%2Fshare%2F1b82VVVLCX%2F"><i
+                    class="fab fa-facebook-f footer-social-links"></i></a></li>
+              <li><a href="https://www.youtube.com/@unigmaschoolofmathematics3988/shorts"><i
+                    class="fab fa-youtube footer-social-links"></i></a></li>
+              <li><a href="https://www.instagram.com/gravityclasses_aligarh/"><i
+                    class="fab fa-instagram footer-social-links"></i></a></li>
+              <li><a href="https://www.linkedin.com/company/gravity-classes"><i
+                    class="fab fa-linkedin-in footer-social-links"></i></a></li>
+            </div>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom text-navy">
+      <a href="">
+        <h3 class="text-white">© 𝟮𝟬𝟮𝟱 𝗚𝗿𝗮𝘷𝗶𝘁𝘆𝗖𝗹𝗮𝘀𝘴𝘦𝘴𝗔𝗹𝗶𝗴𝗮𝗿𝗵. 𝘈𝘭𝘭 𝘙𝘪𝘨𝘩𝘵𝘴
+          𝘙𝘦𝘴𝘦𝘳𝘷𝘦𝘥.</h3>
+      </a>
+    </div>
+  </footer>
+
+  <!-- ================= BOOTSTRAP & JS ================= -->
+  <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.5.3/dist/umd/popper.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.1.0/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/js/main.js"></script>
+
+</body>
+
+</html>

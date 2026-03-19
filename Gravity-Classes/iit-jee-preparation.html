@@ -1,0 +1,949 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gravity Classes - IIT-JEE Preparation in Aligarh</title>
+  <meta name="description"
+    content="Join Gravity Classes in Aligarh for expert IIT-JEE preparation. Comprehensive coaching for Physics, Chemistry, and Mathematics to achieve your engineering dreams.">
+  <meta name="keywords"
+    content="IIT-JEE preparation Aligarh, Gravity Classes IIT-JEE coaching, IIT-JEE syllabus, engineering entrance coaching, IIT-JEE training Aligarh">
+  <meta name="author" content="Gravity Classes">
+  <meta name="robots" content="index, follow">
+  <meta property="og:title" content="Gravity Classes - IIT-JEE Preparation in Aligarh">
+  <meta property="og:description"
+    content="Excel in IIT-JEE with Gravity Classes' expert coaching in Aligarh. Tailored training, mock tests, and personalized mentoring for engineering aspirants.">
+  <meta property="og:image" content="assets/images/logo/gravity-classes-logo.png">
+  <meta property="og:url" content="https://www.gravityclassesaligarh.com/iit-jee-preparation.html">
+  <meta property="og:type" content="website">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Gravity Classes - IIT-JEE Preparation in Aligarh">
+  <meta name="twitter:description"
+    content="Excel in IIT-JEE with Gravity Classes' expert coaching in Aligarh. Tailored training, mock tests, and personalized mentoring for engineering aspirants.">
+  <meta name="twitter:image" content="assets/images/logo/gravity-classes-logo.png">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+    integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <link rel="icon" type="image/png" href="assets/images/logo/logo-gravity.avif" sizes="32x32">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.1.0/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-KyZXEAg3QhqLMpG8r+8fhAXLRk2vvoC2f3B09zVXn8CA5QIVfZOJ3BCsw2P0p/We" crossorigin="anonymous">
+  <link rel="stylesheet" href="style.css">
+  <style>
+    .iitjee-hero {
+      position: relative;
+      background: url('assets/images/iitjee-hero.jpg') no-repeat center center/cover;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      color: white;
+      overflow: hidden;
+    }
+
+    .iitjee-hero::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: rgba(0, 0, 0, 0.5);
+      z-index: 1;
+    }
+
+    .iitjee-hero-content {
+      position: relative;
+      z-index: 2;
+      width: 100%;
+    }
+
+    .iitjee-hero-image {
+      position: sticky;
+      top: 100px;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+      z-index: 3;
+    }
+
+    .iitjee-parallax {
+      background-attachment: fixed;
+      background-position: center;
+      background-repeat: no-repeat;
+      background-size: cover;
+    }
+
+    @media (max-width: 768px) {
+      .iitjee-hero {
+        height: 300px;
+      }
+
+      .iitjee-hero-image {
+        position: relative;
+        top: -40px;
+      }
+    }
+
+    .iitjee-about-section {
+      padding: 50px 0;
+      background-color: #f8f9fa;
+    }
+
+    .iitjee-about-container {
+      display: flex;
+      align-items: center;
+      gap: 30px;
+      flex-wrap: wrap;
+    }
+
+    .iitjee-about-image {
+      flex: 1;
+      min-width: 300px;
+      max-width: 400px;
+    }
+
+    .iitjee-about-image img {
+      width: 100%;
+      height: auto;
+      border-radius: 10px;
+      box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+      object-fit: cover;
+    }
+
+    .iitjee-about-text {
+      flex: 2;
+      min-width: 300px;
+    }
+
+    .iitjee-about-text h1 {
+      font-size: 2.5rem;
+      color: #2c3e50;
+      margin-bottom: 20px;
+    }
+
+    .iitjee-about-text p {
+      font-size: 1.1rem;
+      line-height: 1.6;
+      color: #34495e;
+    }
+
+    .iitjee-about-text .btn {
+      margin-top: 20px;
+    }
+
+    @media (max-width: 768px) {
+      .iitjee-about-container {
+        flex-direction: column;
+        text-align: center;
+      }
+
+      .iitjee-about-image {
+        max-width: 100%;
+      }
+    }
+
+
+    /* FACULTY SECTION  */
+
+     .faculty-section {
+      padding: 80px 0;
+      background: linear-gradient(135deg, #e8f5e8 0%, #c8e6c9 50%, #f0f4f0 100%);
+    }
+
+    .faculty-intro {
+      text-align: center;
+      margin-bottom: 60px;
+    }
+
+    .faculty-intro h2 {
+      font-weight: 700;
+      font-size: 42px;
+      color: black;
+      margin-bottom: 15px;
+    }
+
+    .faculty-intro p {
+      font-size: 18px;
+      color: #555;
+      max-width: 900px;
+      margin: 0 auto;
+    }
+
+    .subject-title {
+      font-weight: 700;
+      font-size: 28px;
+      color: #39a164;
+      position: relative;
+      padding-bottom: 15px;
+    }
+
+    .subject-title::after {
+      content: "";
+      width: 50px;
+      height: 3px;
+      background: #39a164;
+      position: absolute;
+      left: 0;
+      bottom: 0;
+      border-radius: 3px;
+    }
+
+    .faculty-subject-group {
+      margin-bottom: 50px;
+    }
+
+    .faculty-card {
+      background: #ffffff;
+      border-radius: 14px;
+      overflow: hidden;
+      box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+      transition: 0.3s ease;
+      height: 100%;
+      display: flex;
+      flex-direction: column;
+      min-height: 430px;
+      max-height: 430px;
+    }
+
+    .faculty-card:hover {
+      transform: translateY(-10px);
+      box-shadow: 0 12px 30px rgba(57, 161, 100, 0.2);
+    }
+
+    .faculty-img-wrapper {
+      width: 100%;
+      height: 180px;
+      overflow: hidden;
+      background: linear-gradient(135deg, #39a164, #0A1A66);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .faculty-img-wrapper i {
+      font-size: 70px;
+      color: #ffffff;
+    }
+
+    .faculty-info {
+      padding: 20px;
+      text-align: left;
+      overflow-y: auto;
+      scrollbar-width: none;
+    }
+
+    .faculty-info::-webkit-scrollbar {
+      display: none;
+    }
+
+    .faculty-info h4 {
+      font-weight: 700;
+      font-size: 20px;
+      color: black;
+      margin-bottom: 5px;
+      text-align: center;
+    }
+
+    .faculty-info .subject {
+      font-size: 14px;
+      color: #39a164;
+      font-weight: 600;
+      margin-bottom: 10px;
+      text-align: center;
+      display: block;
+    }
+
+    .faculty-info p {
+      font-size: 13px;
+      color: #555;
+      line-height: 1.6;
+      margin-bottom: 8px;
+    }
+
+
+    .carousel-nav {
+      margin-top: 30px;
+    }
+
+    .nav-btn {
+      background: #4caf50;
+      color: white;
+      border: none;
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      cursor: pointer;
+      margin: 0 10px;
+      transition: background 0.3s ease;
+    }
+
+    .nav-btn:hover {
+      background: #388e3c;
+    }
+
+    .dots {
+      display: inline-flex;
+      gap: 10px;
+    }
+
+    .dot {
+      width: 12px;
+      height: 12px;
+      border-radius: 50%;
+      background: #ddd;
+      cursor: pointer;
+      transition: background 0.3s ease;
+    }
+
+    .dot.active {
+      background: #4caf50;
+    }
+
+    /* Animations */
+    @keyframes fadeInUp {
+      from {
+        opacity: 0;
+        transform: translateY(30px);
+      }
+
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    @keyframes slideIn {
+      from {
+        opacity: 0;
+        transform: translateX(50px);
+      }
+
+      to {
+        opacity: 1;
+        transform: translateX(0);
+      }
+    }
+
+    .faculty-slide {
+      animation: fadeInUp 0.8s ease forwards;
+      opacity: 0;
+      transform: translateY(20px);
+    }
+
+    .faculty-slide.active {
+      opacity: 1;
+      transform: translateY(0);
+      animation-delay: 0.2s;
+    }
+
+    /* Stagger Effect for Slides */
+    .faculty-slide:nth-child(1).active {
+      animation-delay: 0s;
+    }
+
+    .faculty-slide:nth-child(2).active {
+      animation-delay: 0.1s;
+    }
+
+    .faculty-slide:nth-child(3).active {
+      animation-delay: 0.2s;
+    }
+
+    .faculty-slide:nth-child(4).active {
+      animation-delay: 0.3s;
+    }
+
+    @media(max-width: 768px) {
+      .iitjee-hero::before {
+        top: -78px;
+      }
+    }
+
+    @media(max-width: 426px) {
+        .iitjee-hero-image {
+          width: 424px;
+          height: 121px;
+          position: relative;
+          top: -89.75px;
+      }
+
+      .iitjee-hero::before {
+          top: -180px;
+      }
+
+      .iitjee-about-section {
+          position: relative;
+          top: -120px;
+      }
+
+    }
+
+    @media(max-width: 376px) {
+      .iitjee-hero-image {
+        width: 100%;
+        height: 100%;
+        top: -97px;
+      }
+
+      .iitjee-hero::before{
+         top: -195px;
+      }
+    }
+
+    @media(max-width: 321px) {
+      .iitjee-hero-image {
+          width: 100%;
+          height: 100%;
+          position: relative;
+          top: -104.75px;
+      }
+
+      .iitjee-hero::before {
+          top: -209px;
+      }
+    }
+
+    /* Responsive */
+    @media (max-width: 768px) {
+      .faculty-spotlight h2 {
+        font-size: 2.2rem;
+      }
+
+      .faculty-slide {
+        padding: 30px 20px;
+        min-height: 350px;
+      }
+
+      .quote {
+        font-size: 1.1rem;
+      }
+
+      .nav-btn {
+        width: 35px;
+        height: 35px;
+      }
+    }
+
+    /* Hover Reveal for Extra Interest */
+    .faculty-profile {
+      transition: all 0.4s ease;
+    }
+
+    .faculty-profile:hover {
+      box-shadow: 0 8px 25px rgba(46, 125, 50, 0.2);
+      transform: scale(1.02);
+    }
+
+    .faculty-profile:hover .bio {
+      color: #2e7d32;
+    }
+  </style>
+</head>
+
+<body>
+  <div class="top-header bg-yac">
+    <div class="container d-flex justifyburgo0 justify-content-between align-items-center">
+      <div class="contact-info">
+        <a href="mailto:unigmaschoolofmathematics@gmail.com" class="text-danger"><i class="fas fa-envelope text-dark"></i>
+          unigmaschoolofmathematics@gmail.com</a>
+        <a href="tel:+918573986324" class="text-danger"><i class="fas fa-phone-alt text-dark"></i>+91-8573986324. </a>
+      </div>
+      <div class="social-links">
+        <a href="https://www.instagram.com/gravityclasses_aligarh/" target="_blank"
+          aria-label="Instagram"><i class="fab fa-instagram text-dark mx-2"></i></a>
+        <a href="https://www.facebook.com/people/Gravity-Classes-Aligarh/61582843487046/?rdid=m7b41P0FhF3H3a2u&share_url=https%3A%2F%2Fwww.facebook.com%2Fshare%2F1b82VVVLCX%2F" target="_blank" aria-label="Facebook"><i
+            class="fab fa-facebook-f text-dark mx-2"></i></a>
+        <a href="https://www.linkedin.com/company/gravity-classes" target="_blank" aria-label="LinkedIn"><i
+            class="fab fa-linkedin-in text-dark mx-2"></i></a>
+        <a href="https://www.youtube.com/@unigmaschoolofmathematics3988/shorts" target="_blank" aria-label="YouTube"><i
+            class="fab fa-youtube text-dark mx-2"></i></a>
+      </div>
+      <!-- <div class="action-links">
+        <a href="tel:+918573986324" class="btn btn-link text-bold text-purple">Call</a>
+      </div> -->
+    </div>
+  </div>
+  <div class="navbar-placeholder"></div>
+  <section class="wapp-section">
+    <a href="https://wa.me/918573986324" target PageRange all="_blank" aria-label="Chat on WhatsApp">
+      <img src="assets/images/logo/whatsappLogo.png" alt="WhatsApp Chat for Gravity Classes.in" class="w-img">
+    </a>
+  </section>
+
+
+  <header class="header" data-header>
+    <div class="container d-flex justify-content-between align-items-center">
+      <a href="/" class="logo d-flex align-items-center" aria-label="Go to homepage">
+        <img src="assets/images/logo/Gravity-logo.png" width="155" alt="gravity Logo" class="img-fluid" />
+      </a>
+
+      </a>
+      <nav class="navbar navbar-expand-lg sidebar-nav" data-navbar>
+        <div class="container-fluid">
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarContent"
+            aria-controls="navbarContent" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <div class="collapse navbar-collapse" id="navbarContent">
+            <button class="navbar-close btn btn-outline-secondary d-lg-none" type="button" data-bs-toggle="collapse"
+              data-bs-target="#navbarContent" aria-label="Close navigation">
+              <span>×</span>
+            </button>
+            <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+              <li class="nav-item mx-2">
+                <a href="index.html" class="nav-link text-yac" data-nav-link><strong>Home</strong></a>
+              </li>
+              <li class="nav-item mx-2">
+                <a href="about.html" class="nav-link text-yac" data-nav-link><strong>About</strong></a>
+              </li>
+              <!-- <li class="nav-item">
+                                <a href="#about" class="nav-link mx-2 text-yac"
+                                    data-nav-link><strong>About</strong></a>
+                            </li> -->
+              <li class="nav-item dropdown-hover">
+                <a class="nav-link dropdown-toggle mx-2 text-yac" href="#" id="productsDropdown" role="button"
+                  data-bs-toggle="dropdown" aria-expanded="false">
+                  <strong>Preparation</strong>
+                </a>
+                <ul class="dropdown-menu-custom" aria-labelledby="productsDropdown">
+                  <li><a class="dropdown-item text-yac" href="iit-jee-preparation.html">IIT-JEE</a></li>
+                  <li><a class="dropdown-item text-yac" href="neet-preparation.html">NEET</a></li>
+                  <li><a class="dropdown-item text-yac" href="foundation-preparation.html">Foundation</a></li>
+                  <li><a class="dropdown-item text-yac" href="entrance-preparation.html">XI Entrance</a></li>
+
+                  <!-- <li><a class="dropdown-item text-yac" href="#products">BALLB</a></li>  
+                                  <li><a class="dropdown-item text-yac" href="#products">B.Ed</a></li> -->
+                </ul>
+              </li>
+
+
+              <li class="nav-item mx-2">
+                <a href="result.html" class="nav-link text-yac" data-nav-link><strong>Results</strong></a>
+              </li>
+              <li class="nav-item">
+                <a href="contact.html" class="nav-link mx-2 text-yac" data-nav-link><strong>Contact</strong></a>
+              </li>
+              <li class="nav-item">
+                <a href="blog.html" class="nav-link mx-2 text-yac" data-nav-link><strong>Blog</strong></a>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </nav>
+      <a href="contact.html" class="btn bg-success ms-3 d-none d-lg-inline-block">Enroll Now</a>
+    </div>
+  </header>
+  <section class="iitjee-hero iitjee-parallax">
+    <div class="iitjee-hero-content">
+      <img src="assets/images/preparation-banner/iit-banner.jpg" alt="IIT-JEE Topper" class="iitjee-hero-image">
+    </div>
+  </section>
+
+  <section class="iitjee-about-section">
+    <div class="container iitjee-about-container">
+      <div class="iitjee-about-image">
+        <img src="assets/images/preparation-banner/iit-post.jpg" alt="IIT-JEE Coaching at Gravity Classes in Aligarh">
+      </div>
+      <div class="iitjee-about-text">
+        <h1>IIT-JEE Preparation at Gravity Classes</h1>
+        <p>At <strong>Gravity Classes</strong> in Aligarh, we are committed to guiding aspiring engineers to excel in
+          the Joint Entrance Examination (JEE Main & Advanced). With over 8 years of experience, our expert faculty
+          delivers comprehensive coaching tailored to the IIT-JEE syllabus, covering Physics, Chemistry, and
+          Mathematics. Our proven teaching methodologies, regular mock tests, and personalized mentoring have led to
+          over 5,000 selections in IIT-JEE examinations. Join our state-of-the-art facilities in Aligarh for interactive
+          classes and a focused approach to secure your admission to prestigious engineering institutes.</p>
+        <a href="#" class="btn bg-success text-white">Enroll Now</a>
+      </div>
+    </div>
+  </section>
+
+
+
+  <!-- Faculty Section -->
+
+
+  <section class="faculty-spotlight" id="jee-faculty-spotlight">
+    <!-- Schema Markup for SEO -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "EducationalOrganization",
+        "name": "Gravity Classes Aligarh",
+        "employee": [
+            {
+                "@type": "Person",
+                "name": "Syed Fahad",
+                "jobTitle": "Maths Faculty and Operational Head",
+                "worksFor": {
+                    "@type": "EducationalOrganization",
+                    "name": "Gravity Classes Aligarh"
+                },
+                "alumniOf": "IIT",
+                "knowsAbout": "JEE Advanced Mathematics Aligarh"
+            },
+            {
+                "@type": "Person",
+                "name": "Shahrukh Ansari",
+                "jobTitle": "Physics Faculty",
+                "worksFor": {
+                    "@type": "EducationalOrganization",
+                    "name": "Gravity Classes Aligarh"
+                },
+                "alumniOf": "IIT",
+                "knowsAbout": "JEE Main Physics Coaching Aligarh"
+            }
+            // Add more for other faculty
+        ]
+    }
+    </script>
+
+   <section class="faculty-section">
+    <div class="container">
+      <div class="faculty-intro">
+        <h2>Our Star Faculties</h2>
+        <p>UP's No.1 Brand is now in your city! With proven result, expert faculty and a strong legacy of excellence, Gravity Classes is here to shape your Future</p>
+      </div>
+
+      <!-- Physics Faculty -->
+      <div class="faculty-subject-group mb-5">
+        <h3 class="subject-title mb-4">Physics</h3>
+        <div class="row g-4">
+          <div class="col-lg-4 col-md-6 mb-4">
+            <div class="faculty-card">
+              <div class="faculty-img-wrapper">
+                <i class="fas fa-atom"></i>
+              </div>
+              <div class="faculty-info">
+                <h4>AKBAR KAMAL</h4>
+                <div class="subject">Physics Expert</div>
+                <p><strong>Experience:</strong> 20+ Years</p>
+                <p><strong>Qualification:</strong> B.Tech, AMU</p>
+                <p><strong>Background:</strong> Ex. Faculty Narayana, Sri Chaitanya, Aakash Institute</p>
+                <p><strong>Achievements:</strong> Mentor of AIR 113, 335, 374 in JEE Advanced | AIR 30 in AIIMS</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-lg-4 col-md-6 mb-4">
+            <div class="faculty-card">
+              <div class="faculty-img-wrapper">
+                <i class="fas fa-magnet"></i>
+              </div>
+              <div class="faculty-info">
+                <h4>Nikhil Yadav</h4>
+                <div class="subject">Physics Expert</div>
+                <p><strong>Experience:</strong> 7+ Years</p>
+                <p><strong>Qualification:</strong> M.Tech NIT Kurukshetra, GATE Qualified</p>
+                <p><strong>Background:</strong> Ex. Faculty Aakash Institute, Narayana</p>
+                <p><strong>Achievements:</strong> Mentor of AIR 356, 678, 956 in JEE Advanced | AIR 435, 548 in NEET</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Chemistry Faculty -->
+      <div class="faculty-subject-group mb-5">
+        <h3 class="subject-title mb-4">Chemistry</h3>
+        <div class="row g-4">
+          <div class="col-lg-4 col-md-6 mb-4">
+            <div class="faculty-card">
+              <div class="faculty-img-wrapper">
+                <i class="fas fa-flask"></i>
+              </div>
+              <div class="faculty-info">
+                <h4>AGRIM SINGHAL</h4>
+                <div class="subject">Chemistry Expert</div>
+                <p><strong>Experience:</strong> 7+ Years</p>
+                <p><strong>Qualification:</strong> M.Sc. Chemistry (IIT Guwahati), GATE Qualified</p>
+                <p><strong>Background:</strong> Ex. Faculty Aakash</p>
+                <p><strong>Achievements:</strong> Mentor of AIR 60, 75, 155, 168, 270 | International Rank 123 & 366 in Science Olympiad</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Mathematics Faculty -->
+      <!-- <div class="faculty-subject-group mb-5">
+        <h3 class="subject-title mb-4">Mathematics</h3>
+        <div class="row g-4">
+          <div class="col-lg-4 col-md-6 mb-4">
+            <div class="faculty-card">
+              <div class="faculty-img-wrapper">
+                <i class="fas fa-calculator"></i>
+              </div>
+              <div class="faculty-info">
+                <h4>Syed Fahad</h4>
+                <div class="subject">Mathematics Expert</div>
+                <p><strong>Experience:</strong> 15+ Years</p>
+                <p><strong>Qualification:</strong> B.Tech, IIT</p>
+                <p><strong>Background:</strong> Ex. Faculty Narayana, Sri Chaitanya</p>
+                <p><strong>Achievements:</strong> Mentor of AIR 45, 89, 156 in JEE Advanced | AIR 234 in JEE Mains</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-lg-4 col-md-6 mb-4">
+            <div class="faculty-card">
+              <div class="faculty-img-wrapper">
+                <i class="fas fa-square-root-alt"></i>
+              </div>
+              <div class="faculty-info">
+                <h4>Shahrukh Ansari</h4>
+                <div class="subject">Mathematics Expert</div>
+                <p><strong>Experience:</strong> 8+ Years</p>
+                <p><strong>Qualification:</strong> M.Sc. Mathematics, NIT Jaipur</p>
+                <p><strong>Background:</strong> Ex. Faculty Aakash Institute</p>
+                <p><strong>Achievements:</strong> Mentor of AIR 267, 456, 789 in JEE Advanced</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div> -->
+
+    </div>
+  </section>
+
+
+
+
+  <section class="parallax" id="contact">
+    <div class="contact-wrapper">
+      <div class="contact-left slide-in-left">
+        <div class="company-info pt-4">
+          <div class="info-block mt-2 animate">
+            <i class="fas fa-map-marker-alt icon"></i>
+            <div>
+              <h2>𝐎𝐮𝐫 𝐎𝐟𝐟𝐢𝐜𝐞 𝐀𝐝𝐝𝐫𝐞𝐬𝐬</h2>
+              <p>Above Bank of Baroda, Abdullah road,
+Aligarh, U.P.</p>
+            </div>
+          </div>
+          <div class="info-block mt-2 animate">
+            <i class="fas fa-envelope icon"></i>
+            <div>
+              <h2>𝐆𝐞𝐧𝐞𝐫𝐚𝐥 𝐄𝐧𝐪𝐮𝐢𝐫𝐢𝐞𝐬</h2>
+              <p><a href="mailto:unigmaschoolofmathematics@gmail.com">unigmaschoolofmathematics@gmail.com</a></p>
+            </div>
+          </div>
+          <div class="info-block mt-2 animate">
+            <i class="fas fa-phone-alt icon"></i>
+            <div>
+              <h2>𝐂𝐚𝐥𝐥 𝐔𝐬</h2>
+              <p><a href="tel:+918573986324">+(91) 8573986324.</a></p>
+            </div>
+          </div>
+          <div class="info-block mt-2 animate">
+            <i class="fab fa-whatsapp icon"></i>
+            <div>
+              <h2>𝗪𝗵𝗮𝘁𝘀𝗔𝗽𝗽 𝗨𝘀</h2>
+              <p><a href="https://wa.me/918573986324" target="_blank">+(91) 8573986324.</a></p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="contact-right slide-in-right">
+        <div class="contact-container">
+          <h1>Talk To Our Experts</h1>
+          <form action="#" method="POST">
+            <div class="form-group animate">
+              <input type="text" id="name" name="name" placeholder="Full Name" class="text-dark mb-3" required>
+              <!-- <label for="name" class="mb-1">Name</label> -->
+            </div>
+            <div class="form-group animate ">
+              <input type="email" id="email" name="email" placeholder="Email" class="text-dark mb-3" required>
+              <!-- <label for="email">Email</label> -->
+            </div>
+            <div class="form-group animate">
+              <input type="tel" id="phone" name="phone" placeholder="Phone Number (Optional)" pattern="[0-9]{10,15}"
+                class="mb-3">
+              <!-- <label for="phone">Phone (Optional)</label> -->
+            </div>
+            <div class="form-group animate">
+              <select id="inquiry_type" name="inquiry_type" required>
+                <option value="" disabled selected>Select Inquiry Type</option>
+                <option value="General">General Inquiry</option>
+                <option value="Courses">Course Information</option>
+                <option value="Support">Support</option>
+              </select>
+              <!-- <label for="inquiry_type">Inquiry Type</label> -->
+            </div>
+            <div class="form-group mt-4 animate">
+              <textarea id="message" name="message" placeholder="Message" rows="3" class="text-dark"
+                required></textarea>
+              <!-- <label for="message">Message</label> -->
+            </div>
+            <button type="submit" class="btn btn-outline-success text-dark touch animate">Send Message</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="footer-content">
+      <div class="footer-logo">
+        <img src="assets/images/logo/logo-gravity.avif" alt="smartChaser Logo">
+      </div>
+      <div class="footer-main ms-0 ms-lg-2">
+        <div class="footer-column mx-4 mx-lg-0">
+          <h3 class="about-heading">𝔸𝕓𝕠𝕦𝕥 𝔾𝕣𝕒𝕧𝕚𝕥𝕪 ℂ𝕝𝕒𝕤𝕤𝕖𝕤</h3>
+          <p><strong>𝘎𝘳𝘢𝘷𝘪𝘵𝘺 𝘊𝘭𝘢𝘴𝘴𝘦𝘴</strong> 𝘪𝘴 𝘢 𝘱𝘳𝘦𝘴𝘵𝘪𝘨𝘪𝘰𝘶𝘴 𝘪𝘯𝘴𝘵𝘪𝘵𝘶𝘵𝘦 𝘧𝘰𝘳
+            𝘵𝘩𝘦 𝘱𝘳𝘦𝘱𝘢𝘳𝘢𝘵𝘪𝘰𝘯 𝘰𝘧 𝘑𝘌𝘌 (𝘔𝘢𝘪𝘯), 𝘑𝘌𝘌 (𝘔𝘢𝘪𝘯 & 𝘈𝘥𝘷𝘢𝘯𝘤𝘦𝘥), 𝘔𝘦𝘥𝘪𝘤𝘢𝘭
+            (𝘕𝘌𝘌𝘛-𝘜𝘎), 𝘗𝘳𝘦-𝘕𝘶𝘳𝘵𝘶𝘳𝘦, 𝘢𝘯𝘥 𝘍𝘰𝘶𝘯𝘥𝘢𝘵𝘪𝘰𝘯 (𝘧𝘰𝘳 𝘊𝘭𝘢𝘴𝘴 𝘝𝘐𝘐𝘐 𝘵𝘰 𝘟,
+            𝘕𝘛𝘚𝘌, 𝘢𝘯𝘥 𝘖𝘭𝘺𝘮𝘱𝘪𝘢𝘥𝘴), 𝘸𝘪𝘵𝘩 𝘰𝘷𝘦𝘳 8 𝘺𝘦𝘢𝘳𝘴 𝘰𝘧 𝘦𝘹𝘱𝘦𝘳𝘪𝘦𝘯𝘤𝘦. 𝘛𝘰
+            𝘥𝘢𝘵𝘦, 𝘸𝘦 𝘩𝘢𝘷𝘦 𝘢𝘤𝘩𝘪𝘦𝘷𝘦𝘥 𝘰𝘷𝘦𝘳 5,000+ 𝘴𝘦𝘭𝘦𝘤𝘵𝘪𝘰𝘯𝘴 𝘪𝘯 𝘐𝘐𝘛-𝘑𝘌𝘌 𝘢𝘯𝘥
+            𝘰𝘷𝘦𝘳 4,500 𝘪𝘯 𝘮𝘦𝘥𝘪𝘤𝘢𝘭 𝘦𝘯𝘵𝘳𝘢𝘯𝘤𝘦 𝘦𝘹𝘢𝘮𝘪𝘯𝘢𝘵𝘪𝘰𝘯𝘴.</p>
+        </div>
+        <div class="footer-column ms-0 ps-0 ms-lg-5">
+          <h3>ℙ𝕣𝕖𝕡𝕒𝕣𝕒𝕥𝕚𝕠𝕟𝕤</h3>
+          <ul class="d-flex flex-column justify-content-start">
+            <li><a href="iit-jee-preparation.html">𝘐𝘐𝘛-𝘑𝘌𝘌</a></li>
+            <li><a href="neet-preparation.html">𝘕𝘌𝘌𝘛</a></li>
+            <li><a href="foundation-preparation.html">𝘍𝘰𝘶𝘯𝘥𝘢𝘵𝘪𝘰𝘯</a></li>
+            <li><a href="entrance-preparation.html">𝘟𝘐 𝘌𝘯𝘵𝘳𝘢𝘯𝘤𝘦</a></li>
+          </ul>
+        </div>
+        <div class="footer-column ms-0 ms-lg-4">
+          <h3>𝕆𝕥𝕙𝕖𝕣 𝕃𝕚𝕟𝕜𝕤</h3>
+          <ul>
+            <li><a href="blog.html">Blogs</a></li>
+            <li><a href="about.html">𝘈𝘣𝘰𝘶𝘵</a></li>
+            <li><a href="contact.html#map-section">𝘚𝘪𝘵𝘦𝘮𝘢𝘱</a></li>
+            <li><a href="contact.html">𝘊𝘰𝘯𝘵𝘢𝘤𝘵</a></li>
+          </ul>
+        </div>
+        <div class="footer-column ms-0 ms-lg-3">
+          <h3>ℂ𝕠𝕟𝕥𝕒𝕔𝕥</h3>
+          <ul>
+            <li><a
+                href="mailto:unigmaschoolofmathematics@gmail.com">unigmaschoolofmathematics@gmail.com</a>
+            </li>
+            <li><a href="tel:+918573986324"><i class="fas fa-phone pe-2"></i>+91 8573986324</a></li>
+            <li><a href="https://wa.me/+918573986324">𝘓𝘪𝘷𝘦 𝘊𝘩𝘢𝘵</a></li>
+          </ul>
+        </div>
+        <div class="footer-column">
+          <h3>𝕊𝕠𝕔𝕚𝕒𝕝 𝕃𝕚𝕟𝕜𝕤</h3>
+          <ul>
+            <div class="footer-social">
+              <li><a href="https://www.facebook.com/people/Gravity-Classes-Aligarh/61582843487046/?rdid=m7b41P0FhF3H3a2u&share_url=https%3A%2F%2Fwww.facebook.com%2Fshare%2F1b82VVVLCX%2F"><i
+                    class="fab fa-facebook-f footer-social-links"></i></a></li>
+              <li><a href="https://www.youtube.com/@unigmaschoolofmathematics3988/shorts"><i
+                    class="fab fa-youtube footer-social-links"></i></a></li>
+              <li><a href="https://www.instagram.com/gravityclasses_aligarh/"><i
+                    class="fab fa-instagram footer-social-links"></i></a></li>
+              <li><a href="https://www.linkedin.com/company/gravity-classes"><i
+                    class="fab fa-linkedin-in footer-social-links"></i></a></li>
+            </div>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom text-navy">
+      <a href="">
+        <h3 class="text-white">© 𝟮𝟬𝟮𝟱 𝗚𝗿𝗮𝘃𝗶𝘁𝘆𝗖𝗹𝗮𝘀𝘴𝗲𝘴𝗔𝗹𝗶𝗴𝗮𝗿𝗵. 𝘈𝘭𝘭 𝘙𝘪𝘨𝘩𝘵𝘴
+          𝘙𝘦𝘴𝘦𝘳𝘷𝘦𝘥.</h3>
+      </a>
+    </div>
+  </footer>
+  <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"
+    integrity="sha384-DfXdz2htPH0lsSSs5nCTpuj/zy4C+OGpamoFVy38MVBnE+IbbVYUew+OrCXaRkfj"
+    crossorigin="anonymous"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.5.3/dist/umd/popper.min.js"
+    integrity="sha384-pzjw8f+ua7Kw1TIq0v8FqFjcJ6pajs/rfdfs3SO+kD4kdeJe3y5B3Gwe5B8z8k1" crossorigin="anonymous"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.1.0/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-U1DAWAznBHeqEIlVSCgzq+c9gqGAJn5c/t99JyeKa9xxaYpSvHU5awsuZVVFIhvj"
+    crossorigin="anonymous"></script>
+  <script src="assets/js/main.js"></script>
+
+  <script>
+    document.addEventListener('DOMContentLoaded', function () {
+      const slides = document.querySelectorAll('.faculty-slide');
+      const dots = document.querySelectorAll('.dot');
+      const prevBtn = document.querySelector('.nav-btn.prev');
+      const nextBtn = document.querySelector('.nav-btn.next');
+      const carousel = document.querySelector('.faculty-carousel');
+
+      let currentSlide = 0;
+      let autoSlideInterval;
+      const slideInterval = 5000; // Auto-slide every 5 seconds
+
+      function updateSlide(index) {
+        // Remove active class from all slides and dots
+        slides.forEach(slide => slide.classList.remove('active'));
+        dots.forEach(dot => dot.classList.remove('active'));
+
+        // Add active class to current slide and dot
+        slides[index].classList.add('active');
+        dots[index].classList.add('active');
+
+        currentSlide = index;
+      }
+
+      function nextSlide() {
+        let nextIndex = (currentSlide + 1) % slides.length;
+        updateSlide(nextIndex);
+      }
+
+      function prevSlide() {
+        let prevIndex = (currentSlide - 1 + slides.length) % slides.length;
+        updateSlide(prevIndex);
+      }
+
+      // Auto-slide function
+      function startAutoSlide() {
+        autoSlideInterval = setInterval(nextSlide, slideInterval);
+      }
+
+      function stopAutoSlide() {
+        clearInterval(autoSlideInterval);
+      }
+
+      // Navigation button events
+      if (nextBtn) {
+        nextBtn.addEventListener('click', function () {
+          stopAutoSlide();
+          nextSlide();
+          startAutoSlide(); // Restart auto-slide after manual action
+        });
+      }
+
+      if (prevBtn) {
+        prevBtn.addEventListener('click', function () {
+          stopAutoSlide();
+          prevSlide();
+          startAutoSlide(); // Restart auto-slide after manual action
+        });
+      }
+
+      // Dot navigation
+      dots.forEach((dot, index) => {
+        dot.addEventListener('click', function () {
+          stopAutoSlide();
+          updateSlide(index);
+          startAutoSlide(); // Restart auto-slide after manual action
+        });
+      });
+
+      // Pause on hover
+      if (carousel) {
+        carousel.addEventListener('mouseenter', stopAutoSlide);
+        carousel.addEventListener('mouseleave', startAutoSlide);
+      }
+
+      // Initialize first slide
+      updateSlide(0);
+
+      // Start auto-slide
+      startAutoSlide();
+    });
+  </script>
+
+
+</body>
+
+</html>
